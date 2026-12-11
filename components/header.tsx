@@ -8,13 +8,12 @@ import { cn } from "@/lib/utils"
 const menuLinks = [
   { label: "about us", href: "/about" },
   { label: "contact", href: "/contact" },
-  { label: "careers", href: "/careers" },
 ]
 
 const projectLinks = [
-  { label: "architecture", href: "/architecture" },
   { label: "interiors", href: "/interiors" },
-  { label: "graphics", href: "/design" },
+  { label: "graphics", href: "/graphics" },
+  { label: "illustrations", href: "/graphics/illustrations" },
 ]
 
 export function Header() {

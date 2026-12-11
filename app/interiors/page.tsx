@@ -8,7 +8,7 @@ const projects = [
     location: "Stuttgart, Germany",
     year: "2025",
     type: "Commercial-Public",
-    image: "/images/private-airbnb-10.png",
+    image: "/images/private-airbnb-10.webp",
   },
   {
     slug: "vr-apartment",
@@ -16,7 +16,7 @@ const projects = [
     location: "Kosovë",
     year: "2024",
     type: "Residential",
-    image: "/images/vr-apartment-07.png",
+    image: "/images/vr-apartment-07.webp",
   },
   {
     slug: "noun-agency",
@@ -24,7 +24,7 @@ const projects = [
     location: "Switzerland",
     year: "2024",
     type: "Office",
-    image: "/images/noun-agency-02.png",
+    image: "/images/noun-agency-02.webp",
   },
   {
     slug: "fa-apartment",
@@ -32,7 +32,7 @@ const projects = [
     location: "Kosovë, Prishtinë",
     year: "2025",
     type: "Residential",
-    image: "/images/header_POSTEDIT.png",
+    image: "/images/header_POSTEDIT.webp",
   },
   {
     slug: "br-private-villa",
@@ -40,7 +40,7 @@ const projects = [
     location: "Bern, Switzerland",
     year: "2025",
     type: "Residential",
-    image: "/images/header_POSTEDIT2.png",
+    image: "/images/header_POSTEDIT2.webp",
   },
 ]
 
@@ -50,7 +50,7 @@ export default function InteriorsPage() {
       {/* Hero Image — Full Viewport */}
       <div className="relative w-full h-screen mb-16 lg:mb-24">
         <Image
-          src="/images/interiors-hero-banner.png"
+          src="/images/interiors-hero-banner.webp"
           alt="studiovendi interiors"
           fill
           priority

@@ -2,11 +2,11 @@ import Link from "next/link"
 import { InteriorNav } from "@/components/interior-nav"
 
 const gallery = [
-  { src: "/images/noun-agency-01.png", alt: "noun agency lounge area with KAWS companion and Wassily chair" },
-  { src: "/images/noun-agency-02.png", alt: "noun agency reading zone with Togo sofa and glass shelving" },
-  { src: "/images/noun-agency-03.png", alt: "noun agency workspace with pool table and ring pendant" },
-  { src: "/images/noun-agency-04.png", alt: "noun agency workspace with iMac and clothing rack" },
-  { src: "/images/noun-agency-05.png", alt: "noun agency production bay with HP plotters and illuminated sign" },
+  { src: "/images/noun-agency-01.webp", alt: "noun agency lounge area with KAWS companion and Wassily chair" },
+  { src: "/images/noun-agency-02.webp", alt: "noun agency reading zone with Togo sofa and glass shelving" },
+  { src: "/images/noun-agency-03.webp", alt: "noun agency workspace with pool table and ring pendant" },
+  { src: "/images/noun-agency-04.webp", alt: "noun agency workspace with iMac and clothing rack" },
+  { src: "/images/noun-agency-05.webp", alt: "noun agency production bay with HP plotters and illuminated sign" },
 ]
 
 export default function NounAgencyPage() {
@@ -15,7 +15,7 @@ export default function NounAgencyPage() {
       {/* Hero — Full Viewport */}
       <div className="relative w-full h-screen mb-16 lg:mb-24 overflow-hidden">
         <img
-          src="/images/noun-agency-01.png"
+          src="/images/noun-agency-01.webp"
           alt="noun agency interior"
           className="absolute inset-0 w-full h-full object-cover"
         />

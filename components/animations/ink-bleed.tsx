@@ -81,8 +81,8 @@ export function InkBleed() {
         style={{
           width: "min(70vw, 1000px)",
           aspectRatio: "4 / 1",
-          WebkitMaskImage: "url(/images/logo.png)",
-          maskImage: "url(/images/logo.png)",
+          WebkitMaskImage: "url(/images/logo.webp)",
+          maskImage: "url(/images/logo.webp)",
           WebkitMaskSize: "contain",
           maskSize: "contain",
           WebkitMaskRepeat: "no-repeat",
@@ -123,7 +123,7 @@ export function InkBleed() {
 
       {/* Final clean logo fades in */}
       <NextImage
-        src="/images/logo.png"
+        src="/images/logo.webp"
         alt="Studio Vendi"
         width={1000}
         height={250}

@@ -55,7 +55,7 @@ export function Handwritten() {
       >
         {/* Faint ghost of the logo so it's clear what's being written */}
         <NextImage
-          src="/images/logo.png"
+          src="/images/logo.webp"
           alt=""
           width={1000}
           height={250}
@@ -81,7 +81,7 @@ export function Handwritten() {
           }}
         >
           <NextImage
-            src="/images/logo.png"
+            src="/images/logo.webp"
             alt="Studio Vendi"
             width={1000}
             height={250}
@@ -123,7 +123,7 @@ export function Handwritten() {
 
         {/* Final crisp logo */}
         <NextImage
-          src="/images/logo.png"
+          src="/images/logo.webp"
           alt="Studio Vendi"
           width={1000}
           height={250}

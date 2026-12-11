@@ -1,71 +1,54 @@
-import { ProjectLayout } from "@/components/project-layout"
-
-const projects = [
-  {
-    id: "brand-identity-luxury",
-    title: "Luxury Brand Identity",
-    location: "Milan, Italy",
-    year: "2024",
-    category: "Branding",
-    status: "Completed",
-    image: "/images/gfx-1.jpg",
-  },
-  {
-    id: "editorial-design",
-    title: "Editorial Design System",
-    location: "New York, USA",
-    year: "2023",
-    category: "Editorial",
-    status: "Completed",
-    image: "/images/gfx-2.jpg",
-  },
-  {
-    id: "packaging-collection",
-    title: "Packaging Collection",
-    location: "Paris, France",
-    year: "2024",
-    category: "Packaging",
-    status: "Completed",
-    image: "/images/gfx-3.jpg",
-  },
-  {
-    id: "wayfinding-system",
-    title: "Wayfinding System",
-    location: "Tokyo, Japan",
-    year: "2024",
-    category: "Signage",
-    status: "Completed",
-    image: "/images/gfx-4.jpg",
-  },
-  {
-    id: "digital-campaign",
-    title: "Digital Campaign",
-    location: "London, UK",
-    year: "2024",
-    category: "Digital",
-    status: "Completed",
-    image: "/images/gfx-5.jpg",
-  },
-  {
-    id: "art-direction",
-    title: "Art Direction Project",
-    location: "Berlin, Germany",
-    year: "2023",
-    category: "Art Direction",
-    status: "Completed",
-    image: "/images/gfx-6.jpg",
-  },
-]
+import Image from "next/image"
+import { ProjectGrid } from "@/components/project-grid"
+import { graphicsProjects } from "@/lib/graphics-projects"
 
 export default function GraphicsPage() {
   return (
-    <ProjectLayout
-      title="STUDIO VENDI GRAPHICS"
-      description="delivers comprehensive visual communication solutions that strengthen brand identities and create meaningful connections with audiences. Our graphic design team combines strategic thinking with creative excellence, developing cohesive visual systems across all touchpoints—from brand identity and editorial design to packaging, signage, and digital experiences."
-      projects={projects}
-      categories={["Branding", "Editorial", "Packaging", "Signage", "Digital", "Art Direction"]}
-      locations={["Milan, Italy", "New York, USA", "Paris, France", "Tokyo, Japan", "London, UK", "Berlin, Germany"]}
-      statuses={["Completed", "In Progress"]}
-    />
+    <main className="pb-20 bg-background flex-1">
+      {/* Hero — full viewport, same as interiors */}
+      <div className="relative w-full h-screen mb-16 lg:mb-24">
+        <Image
+          src="/images/graphics/hero.webp"
+          alt="studiovendi graphics"
+          fill
+          priority
+          className="object-cover"
+          sizes="100vw"
+        />
+        <div className="absolute inset-0 bg-gradient-to-b from-black/10 via-transparent to-black/40" />
+        <div className="absolute bottom-10 left-6 lg:left-12">
+          <p className="text-white/60 text-xs tracking-[0.3em] uppercase font-light mb-2">studiovendi</p>
+          <h1 className="text-white text-5xl lg:text-7xl font-bold lowercase">graphics</h1>
+        </div>
+      </div>
+
+      {/* Content */}
+      <div className="px-6 lg:px-12 max-w-4xl">
+        <div className="space-y-8 font-light text-base lg:text-lg leading-relaxed">
+          <p>
+            Every brand begins as an idea long before it becomes a logo.{" "}
+            <span className="font-bold lowercase">digitalvendi</span>, the digital design side of{" "}
+            <span className="font-bold lowercase">studiovendi</span>, works in that early space, where meaning is
+            still being shaped and where the right form can be found with patience rather than force.
+          </p>
+          <p>
+            We approach identity as a form of listening. A name, a business or a story already holds a tone of its
+            own, and our task is to give it a visual language that feels honest to it. Sometimes that language is a
+            single quiet mark. Sometimes it is a fully drawn world, built by hand, with color and character.
+          </p>
+          <p>
+            What we value most is clarity. A good identity does not need to explain itself or compete for attention.
+            It should be easy to recognise, comfortable to live with, and strong enough to stay relevant as the work
+            around it grows.
+          </p>
+          <p>
+            For us, design is less about decoration and more about care: for detail, for the people who will meet
+            the work, and for the idea at its center.
+          </p>
+        </div>
+      </div>
+
+      <ProjectGrid projects={graphicsProjects} basePath="/graphics" />
+    </main>
   )
 }

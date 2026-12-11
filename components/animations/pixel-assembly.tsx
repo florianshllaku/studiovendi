@@ -27,7 +27,7 @@ export function PixelAssembly() {
 
     const img = new window.Image()
     img.crossOrigin = "anonymous"
-    img.src = "/images/logo.png"
+    img.src = "/images/logo.webp"
 
     img.onload = () => {
       // Target size & position of the final logo
@@ -179,7 +179,7 @@ export function PixelAssembly() {
         className={`absolute inset-0 transition-opacity duration-700 ${revealed ? "opacity-0" : "opacity-100"}`}
       />
       <NextImage
-        src="/images/logo.png"
+        src="/images/logo.webp"
         alt="Studio Vendi"
         width={1000}
         height={250}

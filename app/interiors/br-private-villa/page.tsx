@@ -2,28 +2,28 @@ import Link from "next/link"
 import { InteriorNav } from "@/components/interior-nav"
 
 const gallery = [
-  "/images/001_POSTEDIT2.png",
-  "/images/002_POSTEDIT2.png",
-  "/images/003_POSTEDIT2.png",
-  "/images/004_POSTEDIT2.png",
-  "/images/005_POSTEDIT2.png",
-  "/images/006_POSTEDIT2.png",
-  "/images/007_POSTEDIT2.png",
-  "/images/008_POSTEDIT2.png",
-  "/images/009_POSTEDIT2.png",
-  "/images/010_POSTEDIT2.png",
-  "/images/011_POSTEDIT2.png",
-  "/images/012_POSTEDIT2.png",
-  "/images/013_POSTEDIT2.png",
-  "/images/015_POSTEDIT2.png",
-  "/images/016_POSTEDIT2.png",
-  "/images/020_POSTEDIT2.png",
-  "/images/021_POSTEDIT2.png",
-  "/images/022_POSTEDIT2.png",
-  "/images/014_POSTEDIT2.png",
-  "/images/017_POSTEDIT2.png",
-  "/images/019_POSTEDIT2.png",
-  "/images/018_POSTEDIT2.png",
+  "/images/001_POSTEDIT2.webp",
+  "/images/002_POSTEDIT2.webp",
+  "/images/003_POSTEDIT2.webp",
+  "/images/004_POSTEDIT2.webp",
+  "/images/005_POSTEDIT2.webp",
+  "/images/006_POSTEDIT2.webp",
+  "/images/007_POSTEDIT2.webp",
+  "/images/008_POSTEDIT2.webp",
+  "/images/009_POSTEDIT2.webp",
+  "/images/010_POSTEDIT2.webp",
+  "/images/011_POSTEDIT2.webp",
+  "/images/012_POSTEDIT2.webp",
+  "/images/013_POSTEDIT2.webp",
+  "/images/015_POSTEDIT2.webp",
+  "/images/016_POSTEDIT2.webp",
+  "/images/020_POSTEDIT2.webp",
+  "/images/021_POSTEDIT2.webp",
+  "/images/022_POSTEDIT2.webp",
+  "/images/014_POSTEDIT2.webp",
+  "/images/017_POSTEDIT2.webp",
+  "/images/019_POSTEDIT2.webp",
+  "/images/018_POSTEDIT2.webp",
 ]
 
 export default function BRPrivateVillaPage() {
@@ -32,7 +32,7 @@ export default function BRPrivateVillaPage() {
       {/* Hero — Full Viewport */}
       <div className="relative w-full h-screen mb-16 lg:mb-24 overflow-hidden">
         <img
-          src="/images/header_POSTEDIT2.png"
+          src="/images/header_POSTEDIT2.webp"
           alt="br. private villa"
           className="absolute inset-0 w-full h-full object-cover"
         />

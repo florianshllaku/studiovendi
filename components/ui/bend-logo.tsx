@@ -8,7 +8,7 @@ interface BendLogoProps {
   className?: string
 }
 
-export function BendLogo({ src = "/images/logo.png", className = "" }: BendLogoProps) {
+export function BendLogo({ src = "/images/logo.webp", className = "" }: BendLogoProps) {
   const containerRef = useRef<HTMLDivElement>(null)
 
   useEffect(() => {
@@ -68,7 +68,7 @@ export function BendLogo({ src = "/images/logo.png", className = "" }: BendLogoP
 
         // Moderate bulge effect: vertices close to cursor pop toward camera
         float bulge = exp(-dist * 5.0) * uHover;
-        pos.z += bulge * 1.1;
+        pos.z += bulge * 1.45;
 
         // Subtle ambient wave across the whole plane
         float wave = sin(pos.x * 3.0 + uTime * 1.2) * cos(pos.y * 3.0 + uTime * 0.8);
@@ -81,8 +81,8 @@ export function BendLogo({ src = "/images/logo.png", className = "" }: BendLogoP
         // Subtle radial pinch around cursor
         vec2 toMouse = uv - uMouse;
         float pinchFalloff = exp(-dist * 5.0) * uHover;
-        pos.x += toMouse.x * pinchFalloff * 0.06;
-        pos.y += toMouse.y * pinchFalloff * 0.06;
+        pos.x += toMouse.x * pinchFalloff * 0.08;
+        pos.y += toMouse.y * pinchFalloff * 0.08;
 
         gl_Position = projectionMatrix * modelViewMatrix * vec4(pos, 1.0);
       }

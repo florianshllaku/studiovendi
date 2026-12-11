@@ -71,7 +71,7 @@ export function EchoConvergence() {
           {echoes.map((e) => (
             <NextImage
               key={e.i}
-              src="/images/logo.png"
+              src="/images/logo.webp"
               alt=""
               width={1000}
               height={250}
@@ -89,7 +89,7 @@ export function EchoConvergence() {
 
       {/* The final, crisp logo */}
       <NextImage
-        src="/images/logo.png"
+        src="/images/logo.webp"
         alt="Studio Vendi"
         width={1000}
         height={250}

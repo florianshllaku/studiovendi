@@ -6,9 +6,9 @@ export default function ContactPage() {
   return (
     <main className="pt-24 pb-8 bg-white text-black font-light flex-1 flex flex-col">
       {/* Hero Image - Studio Vendi Branded Banner */}
-      <div className="relative w-full aspect-[4/3] md:aspect-[21/9] mb-16 lg:mb-24">
+      <div className="relative w-full aspect-[16/9] md:aspect-[21/9] mb-16 lg:mb-24">
         <Image
-          src="/images/contact-hero-banner.png"
+          src="/images/contact-hero-banner.webp"
           alt="Studio Vendi"
           fill
           className="object-cover"
@@ -30,9 +30,8 @@ export default function ContactPage() {
             <p className="text-base lg:text-lg">Kosovë</p>
           </div>
 
-          {/* Phone + Email */}
+          {/* Email */}
           <div>
-            <p className="text-base lg:text-lg">T +383 49 666 123</p>
             <p className="text-base lg:text-lg">
               <Link
                 href="mailto:info@studiovendi.com"

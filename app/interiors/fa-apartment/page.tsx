@@ -2,17 +2,17 @@ import Link from "next/link"
 import { InteriorNav } from "@/components/interior-nav"
 
 const gallery = [
-  "/images/001_POSTEDIT.png",
-  "/images/002_POSTEDIT.png",
-  "/images/003_POSTEDIT.png",
-  "/images/004_POSTEDIT.png",
-  "/images/005_POSTEDIT.png",
-  "/images/006_POSTEDIT.png",
-  "/images/007_POSTEDIT.png",
-  "/images/008_POSTEDIT.png",
-  "/images/009_POSTEDIT.png",
-  "/images/010_POSTEDIT.png",
-  "/images/011_POSTEDIT.png",
+  "/images/001_POSTEDIT.webp",
+  "/images/002_POSTEDIT.webp",
+  "/images/003_POSTEDIT.webp",
+  "/images/004_POSTEDIT.webp",
+  "/images/005_POSTEDIT.webp",
+  "/images/006_POSTEDIT.webp",
+  "/images/007_POSTEDIT.webp",
+  "/images/008_POSTEDIT.webp",
+  "/images/009_POSTEDIT.webp",
+  "/images/010_POSTEDIT.webp",
+  "/images/011_POSTEDIT.webp",
 ]
 
 export default function FAApartmentPage() {
@@ -21,7 +21,7 @@ export default function FAApartmentPage() {
       {/* Hero — Full Viewport */}
       <div className="relative w-full h-screen mb-16 lg:mb-24 overflow-hidden">
         <img
-          src="/images/header_POSTEDIT.png"
+          src="/images/header_POSTEDIT.webp"
           alt="f.a. apartment"
           className="absolute inset-0 w-full h-full object-cover"
         />

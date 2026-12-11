@@ -2,14 +2,14 @@ import Link from "next/link"
 import { InteriorNav } from "@/components/interior-nav"
 
 const gallery = [
-  { src: "/images/vr-apartment-07.png", alt: "v.r. apartment living room with marble fireplace and media wall" },
-  { src: "/images/vr-apartment-02.png", alt: "v.r. apartment living room with black spiral staircase" },
-  { src: "/images/vr-apartment-04.png", alt: "v.r. apartment living area with spiral staircase and marble media wall" },
-  { src: "/images/vr-apartment-01.png", alt: "v.r. apartment kitchen island with marble countertop" },
-  { src: "/images/vr-apartment-08.png", alt: "v.r. apartment open plan kitchen and dining" },
-  { src: "/images/vr-apartment-05.png", alt: "v.r. apartment dining area with wood table and open shelving" },
-  { src: "/images/vr-apartment-06.png", alt: "v.r. apartment dining table detail from above" },
-  { src: "/images/vr-apartment-03.png", alt: "v.r. apartment open living and kitchen view" },
+  { src: "/images/vr-apartment-07.webp", alt: "v.r. apartment living room with marble fireplace and media wall" },
+  { src: "/images/vr-apartment-02.webp", alt: "v.r. apartment living room with black spiral staircase" },
+  { src: "/images/vr-apartment-04.webp", alt: "v.r. apartment living area with spiral staircase and marble media wall" },
+  { src: "/images/vr-apartment-01.webp", alt: "v.r. apartment kitchen island with marble countertop" },
+  { src: "/images/vr-apartment-08.webp", alt: "v.r. apartment open plan kitchen and dining" },
+  { src: "/images/vr-apartment-05.webp", alt: "v.r. apartment dining area with wood table and open shelving" },
+  { src: "/images/vr-apartment-06.webp", alt: "v.r. apartment dining table detail from above" },
+  { src: "/images/vr-apartment-03.webp", alt: "v.r. apartment open living and kitchen view" },
 ]
 
 export default function VRApartmentPage() {
