@@ -5,11 +5,12 @@ export const illustrationProjects: GraphicsProject[] = [
   {
     "slug": "posters-pint-23",
     "title": "MC Kresha & Lyrical Son",
-    "location": "Prishtine, Kosova",
+    "location": "Prishtinë, Kosovë",
     "year": "2023",
     "type": "Illustration / Summer Campaign Posters",
     "hero": "/images/illustrations/posters-pint-23/009-hero.webp",
     "heroMobile": "/images/illustrations/posters-pint-23/009-hero-mobile.webp",
+    "thumb": "/images/illustrations/posters-pint-23/thumb.webp",
     "images": [
       "/images/illustrations/posters-pint-23/001.webp",
       "/images/illustrations/posters-pint-23/002.webp",
@@ -31,7 +32,7 @@ export const illustrationProjects: GraphicsProject[] = [
   {
     "slug": "1618-24",
     "title": "1618 - MC Kresha & Lyrical Son",
-    "location": "Prishtine, Kosova",
+    "location": "Prishtinë, Kosovë",
     "year": "2024",
     "type": "Album Artwork & Visual Identity",
     "hero": "/images/illustrations/1618-24/013-hero.webp",
@@ -60,11 +61,12 @@ export const illustrationProjects: GraphicsProject[] = [
   {
     "slug": "salihi-x-ferizi-25",
     "title": "Salihi & Ferizi",
-    "location": "Prishtine, Kosova",
+    "location": "Prishtinë, Kosovë",
     "year": "2025",
     "type": "Album Artwork & Illustration",
     "hero": "/images/illustrations/salihi-x-ferizi-25/019-hero.webp",
     "heroMobile": "/images/illustrations/salihi-x-ferizi-25/019-hero-mobile.webp",
+    "thumb": "/images/illustrations/salihi-x-ferizi-25/thumb.webp",
     "images": [
       "/images/illustrations/salihi-x-ferizi-25/001.webp",
       "/images/illustrations/salihi-x-ferizi-25/002.webp",

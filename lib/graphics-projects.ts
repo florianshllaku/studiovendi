@@ -7,6 +7,7 @@ export type GraphicsProject = {
   type: string
   hero: string
   heroMobile?: string // portrait, full-screen hero on phones
+  thumb?: string // 4:3 card image on the project grid; falls back to hero
   heroPhoneBlack?: boolean // on phones the hero sits uncropped in a full-screen black section
   heroPhoneBg?: string // on phones: full-screen section in this colour (the hero's own plain background), hero shown wide in the middle
   images: string[]
@@ -40,7 +41,7 @@ export const graphicsProjects: GraphicsProject[] = [
   {
     "slug": "h-seferi",
     "title": "H.Seferi",
-    "location": "Suhareka, Kosovo",
+    "location": "Suhareka, Kosovë",
     "year": "2018",
     "type": "Branding / Construction & Concrete Products",
     "hero": "/images/graphics/h-seferi/007-hero.webp",
@@ -63,7 +64,7 @@ export const graphicsProjects: GraphicsProject[] = [
   {
     "slug": "white-dental",
     "title": "White Dental Clinic",
-    "location": "Prishtina, Kosova",
+    "location": "Prishtinë, Kosovë",
     "year": "2018",
     "type": "Branding / Healthcare",
     "hero": "/images/graphics/white-dental/008-hero.mp4",
@@ -86,7 +87,7 @@ export const graphicsProjects: GraphicsProject[] = [
   {
     "slug": "tintin-cocktail",
     "title": "tintin Cocktail Bar",
-    "location": "Prishtina, Kosova",
+    "location": "Prishtinë, Kosovë",
     "year": "2020",
     "type": "Branding / Hospitality",
     "hero": "/images/graphics/tintin-cocktail/011-hero.webp",
@@ -113,7 +114,7 @@ export const graphicsProjects: GraphicsProject[] = [
   {
     "slug": "see-architecture",
     "title": "see Architecture",
-    "location": "Prishtine, Kosova",
+    "location": "Prishtinë, Kosovë",
     "year": "2020",
     "type": "Branding / Architecture",
     "hero": "/images/graphics/see-architecture/007-hero.webp",
@@ -158,7 +159,7 @@ export const graphicsProjects: GraphicsProject[] = [
   {
     "slug": "dome-architecture",
     "title": "Dome Architecture",
-    "location": "Prishtina, Kosova",
+    "location": "Prishtinë, Kosovë",
     "year": "2021",
     "type": "Branding / Architecture",
     "hero": "/images/graphics/dome-architecture/007-hero.webp",
@@ -203,7 +204,7 @@ export const graphicsProjects: GraphicsProject[] = [
   {
     "slug": "a-plus",
     "title": "A Plus",
-    "location": "Prishtina, Kosova",
+    "location": "Prishtinë, Kosovë",
     "year": "2023",
     "type": "Branding / Security",
     "hero": "/images/graphics/a-plus/008-hero.webp",
@@ -227,7 +228,7 @@ export const graphicsProjects: GraphicsProject[] = [
   {
     "slug": "proteccon",
     "title": "Proteccon Consulting",
-    "location": "Prishtina, Kosova",
+    "location": "Prishtinë, Kosovë",
     "year": "2024",
     "type": "Branding / Consulting",
     "hero": "/images/graphics/proteccon/010-hero.webp",
@@ -279,7 +280,7 @@ export const graphicsProjects: GraphicsProject[] = [
   {
     "slug": "sparkai",
     "title": "sparkAI",
-    "location": "Prishtina, Kosova",
+    "location": "Prishtinë, Kosovë",
     "year": "2024",
     "type": "Branding / Technology (AI)",
     "hero": "/images/graphics/sparkai/007-hero.webp",
@@ -302,7 +303,7 @@ export const graphicsProjects: GraphicsProject[] = [
   {
     "slug": "f500",
     "title": "F500",
-    "location": "Prishtina, Kosova",
+    "location": "Prishtinë, Kosovë",
     "year": "2025",
     "type": "Branding / Distribution & Services",
     "hero": "/images/graphics/f500/005-hero.webp",
@@ -347,7 +348,7 @@ export const graphicsProjects: GraphicsProject[] = [
   {
     "slug": "md-legal-consulting",
     "title": "MD Legal",
-    "location": "Prishtina, Kosova",
+    "location": "Prishtinë, Kosovë",
     "year": "2025",
     "type": "Branding / Legal Consulting & Training",
     "hero": "/images/graphics/md-legal-consulting/013-hero.webp",

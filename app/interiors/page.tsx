@@ -42,6 +42,14 @@ const projects = [
     type: "Residential",
     image: "/images/header_POSTEDIT2.webp",
   },
+  {
+    slug: "mountain-villa",
+    title: "Mountain Villa",
+    location: "Artanë, Kosovë",
+    year: "2024",
+    type: "Residential",
+    image: "/images/mountain-villa-01.webp",
+  },
 ]
 
 export default function InteriorsPage() {
@@ -125,7 +133,7 @@ export default function InteriorsPage() {
 
                 {/* Project info overlay — fades up on hover */}
                 <div className="absolute inset-0 flex flex-col justify-end p-6 lg:p-8 opacity-0 translate-y-4 group-hover:opacity-100 group-hover:translate-y-0 transition-all duration-500 ease-out">
-                  <h3 className="text-2xl lg:text-3xl font-bold lowercase text-white mb-2">
+                  <h3 className="text-2xl lg:text-3xl font-bold text-white mb-2">
                     {project.title}
                   </h3>
                   <p className="text-sm lg:text-base font-light text-white/90">

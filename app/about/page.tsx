@@ -31,7 +31,7 @@ export default function AboutPage() {
             </p>
 
             <p className="text-lg lg:text-xl leading-relaxed font-light">
-              Based in Prishtina and collaborating with partners in Germany, Switzerland, and
+              Based in Prishtinë and collaborating with partners in Germany, Switzerland, and
               Norway, <span className="font-bold">studiovendi</span> operates across different
               scales and contexts, delivering projects both locally and internationally.
             </p>

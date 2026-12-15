@@ -92,7 +92,10 @@ export default function BRPrivateVillaPage() {
         ))}
       </div>
 
-      <InteriorNav prev={{ href: "/interiors/fa-apartment", label: "f.a. apartment" }} />
+      <InteriorNav
+        prev={{ href: "/interiors/fa-apartment", label: "f.a. apartment" }}
+        next={{ href: "/interiors/mountain-villa", label: "Mountain Villa" }}
+      />
     </main>
   )
 }

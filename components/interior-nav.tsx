@@ -33,7 +33,7 @@ export function InteriorNav({ prev, next }: InteriorNavProps) {
       {prev ? (
         <Link
           href={prev.href}
-          className="text-sm font-light lowercase bg-white/80 backdrop-blur-sm px-4 py-3 hover:opacity-60 transition-opacity"
+          className="text-sm font-light bg-white/80 backdrop-blur-sm px-4 py-3 hover:opacity-60 transition-opacity"
         >
           ← {prev.label}
         </Link>
@@ -43,7 +43,7 @@ export function InteriorNav({ prev, next }: InteriorNavProps) {
       {next ? (
         <Link
           href={next.href}
-          className="text-sm font-light lowercase bg-white/80 backdrop-blur-sm px-4 py-3 hover:opacity-60 transition-opacity"
+          className="text-sm font-light bg-white/80 backdrop-blur-sm px-4 py-3 hover:opacity-60 transition-opacity"
         >
           {next.label} →
         </Link>

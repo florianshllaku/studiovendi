@@ -10,7 +10,7 @@ export function ProjectGrid({ projects, basePath }: { projects: GraphicsProject[
         {projects.map((project) => (
           <Link key={project.slug} href={`${basePath}/${project.slug}`} className="group block relative overflow-hidden">
             <div className="relative w-full aspect-[4/3] overflow-hidden bg-neutral-100">
-              {isVideo(project.hero) ? (
+              {!project.thumb && isVideo(project.hero) ? (
                 <video
                   src={project.hero}
                   autoPlay
@@ -21,7 +21,7 @@ export function ProjectGrid({ projects, basePath }: { projects: GraphicsProject[
                 />
               ) : (
                 <Image
-                  src={project.hero}
+                  src={project.thumb ?? project.hero}
                   alt={project.title}
                   fill
                   className="object-cover transition-transform duration-[1200ms] ease-out group-hover:scale-105"
