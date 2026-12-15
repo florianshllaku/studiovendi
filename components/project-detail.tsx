@@ -24,16 +24,40 @@ export function ProjectDetail({
   return (
     <main className="pb-20 bg-background flex-1">
       {/* Hero — natural shape, below the 72px fixed header, so it is never cropped */}
-      <div className="w-full mt-[72px] mb-16 lg:mb-24">
+      <div
+        className={`w-full mt-[72px] mb-16 lg:mb-24 ${
+          project.heroPhoneBlack ? "max-md:mt-0 max-md:h-screen max-md:pt-[72px] max-md:bg-black max-md:flex max-md:items-center" : ""
+        }`}
+      >
         {isVideo(project.hero) ? (
           <video src={project.hero} autoPlay muted loop playsInline className="w-full h-auto" />
+        ) : project.heroPhoneBg ? (
+          <>
+            <img src={project.hero} alt={project.title} className="hidden md:block w-full h-auto" />
+            {/* Phone: the hero's plain background colour fills the screen, logo stays large and uncut */}
+            <div
+              className="md:hidden h-[calc(100vh-72px)] flex items-center justify-center overflow-hidden"
+              style={{ backgroundColor: project.heroPhoneBg }}
+            >
+              <img src={project.hero} alt="" className="w-[250vw] max-w-none h-auto" />
+            </div>
+          </>
+        ) : project.heroMobile ? (
+          <picture>
+            <source media="(max-width: 767px)" srcSet={project.heroMobile} />
+            <img
+              src={project.hero}
+              alt={project.title}
+              className="w-full h-[calc(100vh-72px)] object-cover md:h-auto"
+            />
+          </picture>
         ) : (
           <img src={project.hero} alt={project.title} className="w-full h-auto" />
         )}
       </div>
 
       <div className="px-6 lg:px-12 max-w-6xl mx-auto">
-        <h1 className="text-3xl md:text-5xl font-bold lowercase mb-12">{project.title}</h1>
+        <h1 className="text-3xl md:text-5xl font-bold mb-12">{project.title}</h1>
 
         <dl className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-16 pb-16 border-b border-border">
           <div>

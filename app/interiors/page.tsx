@@ -8,7 +8,7 @@ const projects = [
     location: "Stuttgart, Germany",
     year: "2025",
     type: "Commercial-Public",
-    image: "/images/private-airbnb-10.webp",
+    image: "/images/airbnb-01.webp",
   },
   {
     slug: "vr-apartment",

@@ -6,6 +6,9 @@ export type GraphicsProject = {
   year: string
   type: string
   hero: string
+  heroMobile?: string // portrait, full-screen hero on phones
+  heroPhoneBlack?: boolean // on phones the hero sits uncropped in a full-screen black section
+  heroPhoneBg?: string // on phones: full-screen section in this colour (the hero's own plain background), hero shown wide in the middle
   images: string[]
   paragraphs: string[]
 }
@@ -18,6 +21,7 @@ export const graphicsProjects: GraphicsProject[] = [
     "year": "2018",
     "type": "Branding / Furniture",
     "hero": "/images/graphics/eec/007-hero.webp",
+    "heroPhoneBg": "#2b2b2b",
     "images": [
       "/images/graphics/eec/001.webp",
       "/images/graphics/eec/002.webp",
@@ -35,11 +39,12 @@ export const graphicsProjects: GraphicsProject[] = [
   },
   {
     "slug": "h-seferi",
-    "title": "H. Seferi",
+    "title": "H.Seferi",
     "location": "Suhareka, Kosovo",
     "year": "2018",
     "type": "Branding / Construction & Concrete Products",
     "hero": "/images/graphics/h-seferi/007-hero.webp",
+    "heroPhoneBg": "#e9e9e9",
     "images": [
       "/images/graphics/h-seferi/001.webp",
       "/images/graphics/h-seferi/002.webp",
@@ -57,11 +62,12 @@ export const graphicsProjects: GraphicsProject[] = [
   },
   {
     "slug": "white-dental",
-    "title": "WHITE Dental Clinic",
+    "title": "White Dental Clinic",
     "location": "Prishtina, Kosova",
     "year": "2018",
     "type": "Branding / Healthcare",
     "hero": "/images/graphics/white-dental/008-hero.mp4",
+    "heroPhoneBlack": true,
     "images": [
       "/images/graphics/white-dental/001.mp4",
       "/images/graphics/white-dental/002.webp",
@@ -79,11 +85,12 @@ export const graphicsProjects: GraphicsProject[] = [
   },
   {
     "slug": "tintin-cocktail",
-    "title": "tintin",
+    "title": "tintin Cocktail Bar",
     "location": "Prishtina, Kosova",
     "year": "2020",
     "type": "Branding / Hospitality",
     "hero": "/images/graphics/tintin-cocktail/011-hero.webp",
+    "heroPhoneBg": "#debb8c",
     "images": [
       "/images/graphics/tintin-cocktail/001.webp",
       "/images/graphics/tintin-cocktail/002.webp",
@@ -105,11 +112,12 @@ export const graphicsProjects: GraphicsProject[] = [
   },
   {
     "slug": "see-architecture",
-    "title": "SEE Architecture",
+    "title": "see Architecture",
     "location": "Prishtine, Kosova",
     "year": "2020",
     "type": "Branding / Architecture",
     "hero": "/images/graphics/see-architecture/007-hero.webp",
+    "heroPhoneBg": "#000000",
     "images": [
       "/images/graphics/see-architecture/001.webp",
       "/images/graphics/see-architecture/002.webp",
@@ -132,6 +140,7 @@ export const graphicsProjects: GraphicsProject[] = [
     "year": "2021",
     "type": "Branding / HVAC",
     "hero": "/images/graphics/az-lufttechnik/006-hero.webp",
+    "heroPhoneBg": "#ffffff",
     "images": [
       "/images/graphics/az-lufttechnik/001.webp",
       "/images/graphics/az-lufttechnik/002.webp",
@@ -148,11 +157,12 @@ export const graphicsProjects: GraphicsProject[] = [
   },
   {
     "slug": "dome-architecture",
-    "title": "DOME Architecture",
+    "title": "Dome Architecture",
     "location": "Prishtina, Kosova",
     "year": "2021",
     "type": "Branding / Architecture",
     "hero": "/images/graphics/dome-architecture/007-hero.webp",
+    "heroMobile": "/images/graphics/dome-architecture/007-hero.webp",
     "images": [
       "/images/graphics/dome-architecture/001.webp",
       "/images/graphics/dome-architecture/002.webp",
@@ -175,6 +185,7 @@ export const graphicsProjects: GraphicsProject[] = [
     "year": "2021",
     "type": "Branding / Painting & Finishing Works",
     "hero": "/images/graphics/geissert/006-hero.webp",
+    "heroPhoneBg": "#ffffff",
     "images": [
       "/images/graphics/geissert/001.webp",
       "/images/graphics/geissert/002.webp",
@@ -196,6 +207,7 @@ export const graphicsProjects: GraphicsProject[] = [
     "year": "2023",
     "type": "Branding / Security",
     "hero": "/images/graphics/a-plus/008-hero.webp",
+    "heroPhoneBg": "#151f47",
     "images": [
       "/images/graphics/a-plus/001.webp",
       "/images/graphics/a-plus/002.webp",
@@ -219,6 +231,7 @@ export const graphicsProjects: GraphicsProject[] = [
     "year": "2024",
     "type": "Branding / Consulting",
     "hero": "/images/graphics/proteccon/010-hero.webp",
+    "heroPhoneBg": "#dbdbdb",
     "images": [
       "/images/graphics/proteccon/001.webp",
       "/images/graphics/proteccon/002.webp",
@@ -239,11 +252,12 @@ export const graphicsProjects: GraphicsProject[] = [
   },
   {
     "slug": "radostina-hasler",
-    "title": "IH Radostina Hasler",
+    "title": "RH Radostina Hasler",
     "location": "Switzerland",
     "year": "2024",
     "type": "Branding / Architecture",
     "hero": "/images/graphics/radostina-hasler/011-hero.webp",
+    "heroMobile": "/images/graphics/radostina-hasler/011-hero-mobile.webp",
     "images": [
       "/images/graphics/radostina-hasler/001.webp",
       "/images/graphics/radostina-hasler/002.webp",
@@ -264,11 +278,12 @@ export const graphicsProjects: GraphicsProject[] = [
   },
   {
     "slug": "sparkai",
-    "title": "SparkAI",
+    "title": "sparkAI",
     "location": "Prishtina, Kosova",
     "year": "2024",
     "type": "Branding / Technology (AI)",
     "hero": "/images/graphics/sparkai/007-hero.webp",
+    "heroPhoneBg": "#000000",
     "images": [
       "/images/graphics/sparkai/001.webp",
       "/images/graphics/sparkai/002.webp",
@@ -291,6 +306,7 @@ export const graphicsProjects: GraphicsProject[] = [
     "year": "2025",
     "type": "Branding / Distribution & Services",
     "hero": "/images/graphics/f500/005-hero.webp",
+    "heroPhoneBg": "#f1f1f1",
     "images": [
       "/images/graphics/f500/001.webp",
       "/images/graphics/f500/002.webp",
@@ -311,6 +327,7 @@ export const graphicsProjects: GraphicsProject[] = [
     "year": "2025",
     "type": "Branding / Architecture",
     "hero": "/images/graphics/kras-arkitektur/009-hero.webp",
+    "heroMobile": "/images/graphics/kras-arkitektur/009-hero.webp",
     "images": [
       "/images/graphics/kras-arkitektur/001.webp",
       "/images/graphics/kras-arkitektur/002.webp",
@@ -334,6 +351,7 @@ export const graphicsProjects: GraphicsProject[] = [
     "year": "2025",
     "type": "Branding / Legal Consulting & Training",
     "hero": "/images/graphics/md-legal-consulting/013-hero.webp",
+    "heroMobile": "/images/graphics/md-legal-consulting/013-hero-mobile.webp",
     "images": [
       "/images/graphics/md-legal-consulting/001.webp",
       "/images/graphics/md-legal-consulting/002.webp",
@@ -362,6 +380,7 @@ export const graphicsProjects: GraphicsProject[] = [
     "year": "2025",
     "type": "Branding / Streetwear & Lifestyle",
     "hero": "/images/graphics/trading-smiles/010-hero.webp",
+    "heroPhoneBg": "#ffffff",
     "images": [
       "/images/graphics/trading-smiles/001.webp",
       "/images/graphics/trading-smiles/002.webp",

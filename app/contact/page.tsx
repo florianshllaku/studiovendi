@@ -1,18 +1,20 @@
 import Link from "next/link"
-import Image from "next/image"
 import { Instagram, Facebook, Linkedin } from "lucide-react"
 
 export default function ContactPage() {
   return (
-    <main className="pt-24 pb-8 bg-white text-black font-light flex-1 flex flex-col">
-      {/* Hero Image - Studio Vendi Branded Banner */}
-      <div className="relative w-full aspect-[16/9] md:aspect-[21/9] mb-16 lg:mb-24">
-        <Image
-          src="/images/contact-hero-banner.webp"
-          alt="Studio Vendi"
-          fill
-          className="object-cover"
-          priority
+    <main className="pb-8 bg-white text-black font-light flex-1 flex flex-col">
+      {/* Hero — full viewport like the projects; portrait crop on phones, white logo on top */}
+      <div className="relative w-full h-screen mb-16 lg:mb-24 overflow-hidden">
+        <picture>
+          <source media="(max-width: 767px)" srcSet="/images/contact-hero-mobile.webp" />
+          <img src="/images/contact-hero.webp" alt="" className="absolute inset-0 w-full h-full object-cover" />
+        </picture>
+        <div className="absolute inset-0 bg-black/20" />
+        <img
+          src="/images/logo-white.webp"
+          alt="studiovendi"
+          className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 w-[80vw] md:w-[50vw] max-w-[900px] h-auto"
         />
       </div>
 

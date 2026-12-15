@@ -1,4 +1,3 @@
-import Image from "next/image"
 import { ProjectGrid } from "@/components/project-grid"
 import { graphicsProjects } from "@/lib/graphics-projects"
 
@@ -6,16 +5,17 @@ export default function GraphicsPage() {
   return (
     <main className="pb-20 bg-background flex-1">
       {/* Hero — full viewport, same as interiors */}
-      <div className="relative w-full h-screen mb-16 lg:mb-24">
-        <Image
-          src="/images/graphics/hero.webp"
-          alt="studiovendi graphics"
-          fill
-          priority
-          className="object-cover"
-          sizes="100vw"
+      <div className="relative w-full h-screen mb-16 lg:mb-24 pt-[72px] flex items-center justify-center bg-black overflow-hidden">
+        <video
+          src="/images/graphics/v_ad.mp4"
+          autoPlay
+          muted
+          playsInline
+          preload="auto"
+          disablePictureInPicture
+          aria-hidden="true"
+          className="max-w-full max-h-full object-contain scale-[1.4] md:scale-100 pointer-events-none select-none"
         />
-        <div className="absolute inset-0 bg-gradient-to-b from-black/10 via-transparent to-black/40" />
         <div className="absolute bottom-10 left-6 lg:left-12">
           <p className="text-white/60 text-xs tracking-[0.3em] uppercase font-light mb-2">studiovendi</p>
           <h1 className="text-white text-5xl lg:text-7xl font-bold lowercase">graphics</h1>

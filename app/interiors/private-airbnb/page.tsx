@@ -4,26 +4,27 @@ import { InteriorNav } from "@/components/interior-nav"
 
 export default function PrivateAirbnbPage() {
   const images = [
-    "/images/private-airbnb-10.webp",
-    "/images/private-airbnb-01.webp",
-    "/images/private-airbnb-02.png",
-    "/images/private-airbnb-03.webp",
-    "/images/private-airbnb-04.png",
-    "/images/private-airbnb-05.webp",
-    "/images/private-airbnb-06.webp",
-    "/images/private-airbnb-07.webp",
-    "/images/private-airbnb-08.webp",
-    "/images/private-airbnb-09.webp",
-    "/images/private-airbnb-11.webp",
-    "/images/private-airbnb-12.webp",
-    "/images/private-airbnb-13.webp",
-    "/images/private-airbnb-14.webp",
+    "/images/airbnb-01.webp",
+    "/images/airbnb-02-03.webp",
+    "/images/airbnb-04.webp",
+    "/images/airbnb-05.webp",
+    "/images/airbnb-06.webp",
+    "/images/airbnb-07.webp",
+    "/images/airbnb-08.webp",
+    "/images/airbnb-09.webp",
+    "/images/airbnb-10.webp",
+    "/images/airbnb-11.webp",
+    "/images/airbnb-12.webp",
+    "/images/airbnb-13.webp",
+    "/images/airbnb-14.webp",
+    "/images/airbnb-15.webp",
+    "/images/airbnb-16.webp",
   ]
 
   return (
     <main className="pb-20 bg-background flex-1">
-      {/* Hero — the video's own 3840×1646 shape, below the 72px fixed header, so it is never cropped */}
-      <div className="relative w-full aspect-[3840/1646] mt-[72px] mb-16 lg:mb-24 overflow-hidden">
+      {/* Hero — Full Viewport */}
+      <div className="relative w-full h-screen mb-16 lg:mb-24 overflow-hidden">
         <video
           src="/images/header_aribnb.mp4"
           autoPlay
@@ -33,9 +34,9 @@ export default function PrivateAirbnbPage() {
           className="absolute inset-0 w-full h-full object-cover"
         />
         <div className="absolute inset-0 bg-gradient-to-b from-black/10 via-transparent to-black/40" />
-        <div className="absolute bottom-4 left-6 md:bottom-10 lg:left-12">
-          <p className="text-white/60 text-[10px] md:text-xs tracking-[0.3em] uppercase font-light mb-1 md:mb-2">studiovendi</p>
-          <h1 className="text-white text-3xl md:text-5xl lg:text-7xl font-bold lowercase">private airbnb</h1>
+        <div className="absolute bottom-10 left-6 lg:left-12">
+          <p className="text-white/60 text-xs tracking-[0.3em] uppercase font-light mb-2">studiovendi</p>
+          <h1 className="text-white text-5xl lg:text-7xl font-bold lowercase">private airbnb</h1>
         </div>
       </div>
 
@@ -79,11 +80,11 @@ export default function PrivateAirbnbPage() {
 
       {/* Image Gallery - Centered at 50% Width, natural aspect ratios */}
       <div className="flex flex-col gap-3 lg:gap-6 items-center">
-        {images.slice(1).map((image, index) => (
+        {images.map((image, index) => (
           <div key={index} className="relative w-full md:w-1/2">
             <img
               src={image}
-              alt={`Private Airbnb view ${index + 2}`}
+              alt={`Private Airbnb view ${index + 1}`}
               className="w-full h-auto"
             />
           </div>

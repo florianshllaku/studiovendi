@@ -9,6 +9,7 @@ export const illustrationProjects: GraphicsProject[] = [
     "year": "2023",
     "type": "Illustration / Summer Campaign Posters",
     "hero": "/images/illustrations/posters-pint-23/009-hero.webp",
+    "heroMobile": "/images/illustrations/posters-pint-23/009-hero-mobile.webp",
     "images": [
       "/images/illustrations/posters-pint-23/001.webp",
       "/images/illustrations/posters-pint-23/002.webp",
@@ -34,6 +35,7 @@ export const illustrationProjects: GraphicsProject[] = [
     "year": "2024",
     "type": "Album Artwork & Visual Identity",
     "hero": "/images/illustrations/1618-24/013-hero.webp",
+    "heroMobile": "/images/illustrations/1618-24/013-hero-mobile.webp",
     "images": [
       "/images/illustrations/1618-24/001.webp",
       "/images/illustrations/1618-24/002.webp",
@@ -62,6 +64,7 @@ export const illustrationProjects: GraphicsProject[] = [
     "year": "2025",
     "type": "Album Artwork & Illustration",
     "hero": "/images/illustrations/salihi-x-ferizi-25/019-hero.webp",
+    "heroMobile": "/images/illustrations/salihi-x-ferizi-25/019-hero-mobile.webp",
     "images": [
       "/images/illustrations/salihi-x-ferizi-25/001.webp",
       "/images/illustrations/salihi-x-ferizi-25/002.webp",

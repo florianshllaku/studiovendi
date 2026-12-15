@@ -30,7 +30,7 @@ export function ProjectGrid({ projects, basePath }: { projects: GraphicsProject[
               )}
               <div className="absolute inset-0 bg-black/0 group-hover:bg-black/40 transition-colors duration-500 ease-out" />
               <div className="absolute inset-0 flex flex-col justify-end p-6 lg:p-8 opacity-0 translate-y-4 group-hover:opacity-100 group-hover:translate-y-0 transition-all duration-500 ease-out">
-                <h3 className="text-2xl lg:text-3xl font-bold lowercase text-white mb-2">{project.title}</h3>
+                <h3 className="text-2xl lg:text-3xl font-bold text-white mb-2">{project.title}</h3>
                 <p className="text-sm lg:text-base font-light text-white/90">
                   {project.location} · {project.year} · {project.type}
                 </p>
