@@ -25,16 +25,16 @@ export default function ContactPage() {
         <div className="space-y-8 font-light">
           {/* Address */}
           <div>
-            <p className="text-base lg:text-lg">
+            <p className="text-base">
               Rr. Vëllezerit Gervalla, Bregu i Diellit,
             </p>
-            <p className="text-base lg:text-lg">Prishtinë 10000</p>
-            <p className="text-base lg:text-lg">Kosovë</p>
+            <p className="text-base">Prishtinë 10000</p>
+            <p className="text-base">Kosovë</p>
           </div>
 
           {/* Email */}
           <div>
-            <p className="text-base lg:text-lg">
+            <p className="text-base">
               <Link
                 href="mailto:info@studiovendi.com"
                 className="hover:opacity-60 transition-opacity underline underline-offset-4 decoration-1"
@@ -46,7 +46,7 @@ export default function ContactPage() {
 
           {/* Follow us */}
           <div className="pt-4">
-            <p className="text-base lg:text-lg font-bold mb-4">Follow us:</p>
+            <p className="text-base font-bold mb-4">Follow us:</p>
             <div className="flex items-center gap-5">
               <Link
                 href="https://www.instagram.com/studiovendi/"

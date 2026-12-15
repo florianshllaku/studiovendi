@@ -24,7 +24,7 @@ export default function GraphicsPage() {
 
       {/* Content */}
       <div className="px-6 lg:px-12 max-w-4xl">
-        <div className="space-y-8 font-light text-base lg:text-lg leading-relaxed">
+        <div className="space-y-8 font-light text-base leading-relaxed text-justify">
           <p>
             Every brand begins as an idea long before it becomes a logo.{" "}
             <span className="font-bold lowercase">digitalvendi</span>, the digital design side of{" "}

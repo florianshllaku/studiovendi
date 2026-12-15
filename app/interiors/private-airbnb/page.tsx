@@ -68,7 +68,7 @@ export default function PrivateAirbnbPage() {
       </div>
 
       {/* Project Description - same width as images */}
-      <div className="w-full px-6 md:px-0 md:w-1/2 mx-auto mb-12 lg:mb-16 space-y-5 font-light text-sm lg:text-base leading-relaxed">
+      <div className="w-full px-6 md:px-0 md:w-1/2 mx-auto mb-12 lg:mb-16 space-y-5 font-light text-base leading-relaxed text-justify">
         <p>The space is conceived as a central living environment, where balance between composition, color, and volume shapes a refined and cohesive atmosphere, creating a clear and coherent spatial experience.</p>
         <p>Design approach is based on visual clarity and the use of uniformly colored materials, contributing to a calm and contemporary aesthetic.</p>
         <p>Clean surfaces and balanced tones define a functional space with a refined visual presence. The space follows the same formal logic, where controlled colors and simple forms support a calm and balanced atmosphere.</p>

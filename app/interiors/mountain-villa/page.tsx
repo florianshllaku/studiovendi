@@ -57,7 +57,7 @@ export default function MountainVillaPage() {
       </div>
 
       {/* Project Description - same width as images */}
-      <div className="w-full px-6 md:px-0 md:w-1/2 mx-auto mb-12 lg:mb-16 space-y-5 font-light text-sm lg:text-base leading-relaxed">
+      <div className="w-full px-6 md:px-0 md:w-1/2 mx-auto mb-12 lg:mb-16 space-y-5 font-light text-base leading-relaxed text-justify">
         <p>The interior design of the villa has been carefully developed in full alignment with the client&apos;s vision, which centers on creating a space that reflects the warmth, tranquility, and harmony of nature.</p>
         <p>At the heart of this concept lies the use of natural materials—such as wood, stone, and organic textures—chosen to evoke a deep sense of connection with the surrounding environment.</p>
         <p>The color palette is built around warm, earthy tones, including terracotta and soft shades of green, which reinforce the natural feel and establish a welcoming, soothing atmosphere.</p>

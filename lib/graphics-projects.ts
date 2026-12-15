@@ -7,6 +7,8 @@ export type GraphicsProject = {
   type: string
   hero: string
   heroMobile?: string // portrait, full-screen hero on phones
+  heroText?: "dark" // black title on the hero (light artwork); default white
+  heroMobileText?: "dark" // same, for heroMobile
   thumb?: string // 4:3 card image on the project grid; falls back to hero
   heroPhoneBlack?: boolean // on phones the hero sits uncropped in a full-screen black section
   heroPhoneBg?: string // on phones: full-screen section in this colour (the hero's own plain background), hero shown wide in the middle
@@ -45,6 +47,7 @@ export const graphicsProjects: GraphicsProject[] = [
     "year": "2018",
     "type": "Branding / Construction & Concrete Products",
     "hero": "/images/graphics/h-seferi/007-hero.webp",
+    "heroText": "dark",
     "heroPhoneBg": "#e9e9e9",
     "images": [
       "/images/graphics/h-seferi/001.webp",
@@ -91,6 +94,7 @@ export const graphicsProjects: GraphicsProject[] = [
     "year": "2020",
     "type": "Branding / Hospitality",
     "hero": "/images/graphics/tintin-cocktail/011-hero.webp",
+    "heroText": "dark",
     "heroPhoneBg": "#debb8c",
     "images": [
       "/images/graphics/tintin-cocktail/001.webp",
@@ -141,6 +145,7 @@ export const graphicsProjects: GraphicsProject[] = [
     "year": "2021",
     "type": "Branding / HVAC",
     "hero": "/images/graphics/az-lufttechnik/006-hero.webp",
+    "heroText": "dark",
     "heroPhoneBg": "#ffffff",
     "images": [
       "/images/graphics/az-lufttechnik/001.webp",
@@ -186,6 +191,7 @@ export const graphicsProjects: GraphicsProject[] = [
     "year": "2021",
     "type": "Branding / Painting & Finishing Works",
     "hero": "/images/graphics/geissert/006-hero.webp",
+    "heroText": "dark",
     "heroPhoneBg": "#ffffff",
     "images": [
       "/images/graphics/geissert/001.webp",
@@ -232,6 +238,7 @@ export const graphicsProjects: GraphicsProject[] = [
     "year": "2024",
     "type": "Branding / Consulting",
     "hero": "/images/graphics/proteccon/010-hero.webp",
+    "heroText": "dark",
     "heroPhoneBg": "#dbdbdb",
     "images": [
       "/images/graphics/proteccon/001.webp",
@@ -307,6 +314,7 @@ export const graphicsProjects: GraphicsProject[] = [
     "year": "2025",
     "type": "Branding / Distribution & Services",
     "hero": "/images/graphics/f500/005-hero.webp",
+    "heroText": "dark",
     "heroPhoneBg": "#f1f1f1",
     "images": [
       "/images/graphics/f500/001.webp",
@@ -381,6 +389,7 @@ export const graphicsProjects: GraphicsProject[] = [
     "year": "2025",
     "type": "Branding / Streetwear & Lifestyle",
     "hero": "/images/graphics/trading-smiles/010-hero.webp",
+    "heroText": "dark",
     "heroPhoneBg": "#ffffff",
     "images": [
       "/images/graphics/trading-smiles/001.webp",

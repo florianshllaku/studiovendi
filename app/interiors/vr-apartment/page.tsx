@@ -57,7 +57,7 @@ export default function VRApartmentPage() {
       </div>
 
       {/* Project Description - same width as images */}
-      <div className="w-full px-6 md:px-0 md:w-1/2 mx-auto mb-12 lg:mb-16 space-y-5 font-light text-sm lg:text-base leading-relaxed">
+      <div className="w-full px-6 md:px-0 md:w-1/2 mx-auto mb-12 lg:mb-16 space-y-5 font-light text-base leading-relaxed text-justify">
         <p>This environment represents an elegant interweaving of neoclassical and contemporary styles, where a special attention is paid to symmetry and noble materials such as marble and wood.</p>
         <p>The living space is dominated by a marble fireplace with its own ash that stands as a reference point, surrounded by wall frames that give structure and a kind of architectural order to the room. The media wall is conceived as a collage of textures, where the wood panel with vertical veins breaks the coldness of the calacatta marble, while an integrated library on the side adds a functional element that fills the volume. A very artistic detail is the organically shaped mirror and the hanging lampshade that resembles tree branches with white flowers, bringing a sense of naturalness to an environment with mainly straight lines.</p>
         <p>Moving towards the kitchen area, the design takes on a more "shaker" and traditional character, but refreshed with neutral colors such as "greige" and browns. The dark center island serves as a strong visual contrast to the rest of the furnishings, connecting beautifully with the marble surface that is repeated here as well. The use of metal mesh on the cabinet doors and open shelves gives the kitchen a slightly European rustic feel, while modern stainless steel appliances keep it firmly within our time.</p>

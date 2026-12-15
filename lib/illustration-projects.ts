@@ -9,6 +9,7 @@ export const illustrationProjects: GraphicsProject[] = [
     "year": "2023",
     "type": "Illustration / Summer Campaign Posters",
     "hero": "/images/illustrations/posters-pint-23/009-hero.webp",
+    "heroText": "dark",
     "heroMobile": "/images/illustrations/posters-pint-23/009-hero-mobile.webp",
     "thumb": "/images/illustrations/posters-pint-23/thumb.webp",
     "images": [
@@ -65,6 +66,8 @@ export const illustrationProjects: GraphicsProject[] = [
     "year": "2025",
     "type": "Album Artwork & Illustration",
     "hero": "/images/illustrations/salihi-x-ferizi-25/019-hero.webp",
+    "heroText": "dark",
+    "heroMobileText": "dark",
     "heroMobile": "/images/illustrations/salihi-x-ferizi-25/019-hero-mobile.webp",
     "thumb": "/images/illustrations/salihi-x-ferizi-25/thumb.webp",
     "images": [

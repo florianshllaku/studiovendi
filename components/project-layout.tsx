@@ -29,7 +29,7 @@ export function ProjectLayout({
       {/* Header Section */}
       <div className="max-w-3xl mb-16">
         <h1 className="text-sm font-medium uppercase tracking-wider mb-4">{title}</h1>
-        <p className="text-base lg:text-lg leading-relaxed text-foreground/80">{description}</p>
+        <p className="text-base leading-relaxed text-justify text-foreground/80">{description}</p>
       </div>
 
       {/* Projects Grid */}
