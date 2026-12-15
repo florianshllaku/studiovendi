@@ -15,7 +15,7 @@ export default function AboutPage() {
 
       {/* Intro Section */}
       <div className="px-6 lg:px-12 pb-20">
-        <div className="max-w-4xl mb-20">
+        <div className="mb-20">
           <h1 className="text-4xl lg:text-6xl font-bold mb-10 lowercase">about us</h1>
 
           <div className="space-y-8">
@@ -65,7 +65,7 @@ export default function AboutPage() {
           </div>
         </div>
 
-        <div className="max-w-4xl mb-20">
+        <div className="mb-20">
           <div className="space-y-8">
             <p className="text-base leading-relaxed text-justify font-light">
               <span className="font-bold">digitalvendi</span> is the digital design branch of{" "}

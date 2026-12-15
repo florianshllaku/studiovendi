@@ -23,7 +23,7 @@ export default function GraphicsPage() {
       </div>
 
       {/* Content */}
-      <div className="px-6 lg:px-12 max-w-4xl">
+      <div className="px-6 lg:px-12">
         <div className="space-y-8 font-light text-base leading-relaxed text-justify">
           <p>
             Every brand begins as an idea long before it becomes a logo.{" "}

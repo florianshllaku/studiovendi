@@ -21,7 +21,7 @@ export default function IllustrationsPage() {
       </div>
 
       {/* Content */}
-      <div className="px-6 lg:px-12 max-w-4xl">
+      <div className="px-6 lg:px-12">
         <h2 className="text-2xl lg:text-3xl font-bold mb-8">Illustration &amp; Artistic Drawing</h2>
         <div className="space-y-8 font-light text-base leading-relaxed text-justify">
           <p>
