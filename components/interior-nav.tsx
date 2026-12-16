@@ -26,14 +26,14 @@ export function InteriorNav({ prev, next }: InteriorNavProps) {
 
   return (
     <div
-      className={`fixed bottom-14 left-1/2 -translate-x-1/2 z-40 flex items-center gap-4 md:gap-10 w-[90vw] md:w-auto justify-between md:justify-normal transition-opacity duration-300 ${
-        visible ? "opacity-100 pointer-events-auto" : "opacity-0 pointer-events-none"
+      className={`fixed bottom-14 left-6 right-6 lg:left-12 lg:right-12 z-40 flex items-center gap-4 justify-between pointer-events-none transition-[opacity,visibility] duration-300 ${
+        visible ? "opacity-100 visible" : "opacity-0 invisible"
       }`}
     >
       {prev ? (
         <Link
           href={prev.href}
-          className="text-sm font-light bg-white/80 backdrop-blur-sm px-4 py-3 hover:opacity-60 transition-opacity"
+          className="text-sm font-light pointer-events-auto bg-black text-white px-4 py-3 hover:opacity-60 transition-opacity"
         >
           ← {prev.label}
         </Link>
@@ -43,7 +43,7 @@ export function InteriorNav({ prev, next }: InteriorNavProps) {
       {next ? (
         <Link
           href={next.href}
-          className="text-sm font-light bg-white/80 backdrop-blur-sm px-4 py-3 hover:opacity-60 transition-opacity"
+          className="text-sm font-light pointer-events-auto bg-black text-white px-4 py-3 hover:opacity-60 transition-opacity"
         >
           {next.label} →
         </Link>

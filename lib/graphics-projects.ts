@@ -43,7 +43,7 @@ export const graphicsProjects: GraphicsProject[] = [
   {
     "slug": "h-seferi",
     "title": "H.Seferi",
-    "location": "Suhareka, Kosovë",
+    "location": "Therandë, Kosovë",
     "year": "2018",
     "type": "Branding / Construction & Concrete Products",
     "hero": "/images/graphics/h-seferi/007-hero.webp",

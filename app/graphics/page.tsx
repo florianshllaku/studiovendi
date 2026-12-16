@@ -6,16 +6,19 @@ export default function GraphicsPage() {
     <main className="pb-20 bg-background flex-1">
       {/* Hero — full viewport, same as interiors */}
       <div className="relative w-full h-screen mb-16 lg:mb-24 pt-[72px] flex items-center justify-center bg-black overflow-hidden">
+        {/* Phones get the portrait cut filling the screen; the browser picks one source, so only one file downloads */}
         <video
-          src="/images/graphics/v_ad.mp4"
           autoPlay
           muted
           playsInline
           preload="auto"
           disablePictureInPicture
           aria-hidden="true"
-          className="max-w-full max-h-full object-contain scale-[1.4] md:scale-100 pointer-events-none select-none"
-        />
+          className="w-full h-full object-cover md:w-auto md:h-auto md:max-w-full md:max-h-full md:object-contain pointer-events-none select-none"
+        >
+          <source media="(max-width: 767px)" src="/images/graphics/v_ad-mobile.mp4" type="video/mp4" />
+          <source src="/images/graphics/v_ad.mp4" type="video/mp4" />
+        </video>
         <div className="absolute bottom-10 left-6 lg:left-12">
           <p className="text-white/60 text-xs tracking-[0.3em] uppercase font-light mb-2">studiovendi</p>
           <h1 className="text-white text-5xl lg:text-7xl font-bold lowercase">graphics</h1>
